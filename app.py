@@ -1,5 +1,5 @@
 #Exercise time tracker
-#This program calculates the total hours you have exercised this week.
+
 
 #Welcome message
 print('Welcome to my python assignment!')
