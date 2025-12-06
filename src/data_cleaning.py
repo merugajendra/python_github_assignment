@@ -9,7 +9,7 @@ def load_data(file_path):
 def clean_column_names(df):
     '''Standardizes column names to lowercase and replaces spaces with underscores.'''
     df.columns = df.columns.str.lower().str.strip().str.replace(' ', '_')
-    return df\
+    return df
     
 def convert_string_to_numeric(df):
     '''converts strings such as price and quanity to numeric values to I can later remove any balnks in the rows should they not have a postive number'''
